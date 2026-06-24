@@ -3,7 +3,7 @@ import os
 
 app = Flask(__name__)
 
-@app.route("/")
+@app.route("/api")
 def home():
     return os.getenv("MENSAJE", "Hola desde Backend")
 
